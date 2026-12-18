@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Studio KSHITIJ — Audio &amp; Music Production Studio, Durgapur</title>
+    <meta
+      name="description"
+      content="Studio KSHITIJ in Durgapur, West Bengal — Professional studio recording, music production, voice dubbing, acoustic spaces, and post-production sound. Open daily 2 PM – 12 AM IST."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>Studio KSHITIJ</span>
+        </a>
+        <div class="header-right">
+          <span id="ist-status" class="status-pill">OPEN DAILY · 2 PM – 12 AM IST</span>
+          <a class="btn btn-sm btn-primary" href="tel:+919332008432">Call Now</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="container main-stack">
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">Durgapur · IQ City MC2 · 5th Floor</span>
+          <h1>Soundcrafted in Durgapur — Studio KSHITIJ</h1>
+          <p class="lead">
+            Acoustically treated recording, music production, voice dubbing, and post-production
+            sound space at Myrtle Croft 2, Bijra / B-Zone, Durgapur.
+          </p>
+          <div class="hero-actions">
+            <a
+              class="btn btn-primary"
+              href="https://maps.app.goo.gl/mKDYwaJKo2p4cKtD8?g_st=ac"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Open in Google Maps
+            </a>
+            <a class="btn" href="tel:+919332008432">Call +91 93320 08432</a>
+            <a class="btn" href="#estimator">Estimate Session</a>
+          </div>
+        </div>
+
+        <div class="visualizer-card" aria-label="Live Rust WebAssembly acoustic visualizer">
+          <div class="vis-head">
+            <span class="vis-title">WASM Acoustic Console</span>
+            <span class="vis-badge">Rust + WebAssembly</span>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="studio-canvas" aria-label="Live audio spectrum and waveform"></canvas>
+          </div>
+          <div class="preset-row" role="group" aria-label="Acoustic presets">
+            <button type="button" class="preset-btn active" data-preset="0">Vocal Warmth</button>
+            <button type="button" class="preset-btn" data-preset="1">Acoustic</button>
+            <button type="button" class="preset-btn" data-preset="2">Synth Bass</button>
+            <button type="button" class="preset-btn" data-preset="3">Mastering</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <div class="section-head">
+          <h2>Studio Services</h2>
+          <p>End-to-end audio production for vocalists, bands, creators, and filmmakers.</p>
+        </div>
+        <div class="services-grid">
+          <article class="card">
+            <h3>Studio Recording</h3>
+            <p>Multi-track vocal &amp; instrument capture in an isolated acoustic room.</p>
+          </article>
+          <article class="card">
+            <h3>Music Production</h3>
+            <p>Full arrangement, beat design, MIDI orchestration, and sonic direction.</p>
+          </article>
+          <article class="card">
+            <h3>Voice &amp; Dubbing</h3>
+            <p>Crisp voiceovers, ADR, podcasts, and regional/commercial dubbing suites.</p>
+          </article>
+          <article class="card">
+            <h3>Acoustic Spaces</h3>
+            <p>Tuned tracking environment engineered for clean reflections and low noise floor.</p>
+          </article>
+          <article class="card">
+            <h3>Post-Production</h3>
+            <p>Precision editing, mixing, loudness balancing, and release-ready mastering.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="estimator" class="section estimator-card">
+        <div class="section-head">
+          <h2>Interactive Session Estimator</h2>
+          <p>Calculated in real time by our Rust/WASM pricing engine (10% off 4+ hrs, 15% off 8+ hrs).</p>
+        </div>
+        <div class="estimator-grid">
+          <div class="controls-stack">
+            <div class="field">
+              <label for="est-service">Service</label>
+              <select id="est-service">
+                <option value="0" selected>Studio Recording (₹1,200/hr)</option>
+                <option value="1">Music Production (₹1,800/hr)</option>
+                <option value="2">Voice &amp; Dubbing (₹1,000/hr)</option>
+                <option value="3">Acoustic Space (₹1,100/hr)</option>
+                <option value="4">Post-Production (₹1,500/hr)</option>
+              </select>
+            </div>
+            <div class="field">
+              <div class="label-row">
+                <label for="est-hours">Session Duration</label>
+                <strong id="est-hours-val">3 hrs</strong>
+              </div>
+              <input id="est-hours" type="range" min="1" max="12" step="1" value="3" />
+            </div>
+            <div class="toggles-row">
+              <label class="toggle-chip">
+                <input id="est-engineer" type="checkbox" checked />
+                <span>Dedicated Sound Engineer (+₹400/hr)</span>
+              </label>
+              <label class="toggle-chip">
+                <input id="est-mastering" type="checkbox" />
+                <span>Release Mastering (+₹1,500)</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="estimate-summary">
+            <span class="sum-label">Estimated Total</span>
+            <div id="est-total" class="sum-total">₹4,800</div>
+            <p id="est-breakdown" class="sum-breakdown">Studio Recording · 3 hr(s)</p>
+            <a class="btn btn-primary" href="tel:+919332008432">Book Session · +91 93320 08432</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="location" class="section location-card">
+        <div class="location-info">
+          <h2>Visit Studio KSHITIJ</h2>
+          <p class="address">
+            <strong>5th Floor, Flat No. 5C, Myrtle Croft 2</strong><br />
+            IQ City MC2 Building, Mohunbagan Avenue, Bijra / B-Zone<br />
+            Durgapur, West Bengal 713205, India
+          </p>
+          <ul class="meta-list">
+            <li><strong>Hours:</strong> Open Daily (Mon – Sun), 2:00 PM – 12:00 AM IST</li>
+            <li><strong>Phone:</strong> <a href="tel:+919332008432">+91 93320 08432</a></li>
+          </ul>
+          <div class="hero-actions">
+            <a
+              class="btn btn-primary"
+              href="https://maps.app.goo.gl/mKDYwaJKo2p4cKtD8?g_st=ac"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Directions on Google Maps
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© 2026 Studio KSHITIJ · Published by Cyberia Org</span>
+        <div class="footer-links">
+          <a
+            href="https://github.com/cyberia-org/studio-kshitij"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+          <a
+            href="https://github.com/cyberia-org/studio-kshitij/blob/main/docs/COCOMO-2000-REPORT.md"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            COCOMO 2000 Report
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

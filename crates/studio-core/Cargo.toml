@@ -1,0 +1,8 @@
+[package]
+name = "studio-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Pure Rust status, acoustic visualizer, and session estimator engine for Studio KSHITIJ"
+
+[dependencies]
