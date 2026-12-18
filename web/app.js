@@ -124,6 +124,47 @@ async function main() {
   }
 
   requestAnimationFrame(render);
+
+  // Studio Photo Lightbox
+  const lightbox = document.getElementById("photo-lightbox");
+  const lightboxImg = document.getElementById("lightbox-img");
+  const lightboxCaption = document.getElementById("lightbox-caption");
+  const lightboxClose = document.getElementById("lightbox-close");
+
+  document.querySelectorAll(".gallery-trigger").forEach((trigger) => {
+    trigger.addEventListener("click", () => {
+      if (!lightbox || !lightboxImg) return;
+      lightboxImg.src = trigger.dataset.full || "";
+      if (lightboxCaption) {
+        lightboxCaption.textContent = trigger.dataset.caption || "";
+      }
+      if (typeof lightbox.showModal === "function") {
+        lightbox.showModal();
+      } else {
+        lightbox.setAttribute("open", "");
+      }
+    });
+  });
+
+  function closeLightbox() {
+    if (!lightbox) return;
+    if (typeof lightbox.close === "function" && lightbox.open) {
+      lightbox.close();
+    } else {
+      lightbox.removeAttribute("open");
+    }
+  }
+
+  if (lightboxClose) {
+    lightboxClose.addEventListener("click", closeLightbox);
+  }
+  if (lightbox) {
+    lightbox.addEventListener("click", (ev) => {
+      if (ev.target === lightbox) {
+        closeLightbox();
+      }
+    });
+  }
 }
 
 main();

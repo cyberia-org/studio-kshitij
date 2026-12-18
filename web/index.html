@@ -64,6 +64,41 @@
         </div>
       </section>
 
+      <section id="gallery" class="section">
+        <div class="section-head">
+          <h2>Inside Studio KSHITIJ</h2>
+          <p>Real studio view from the IQ City MC2 location in Durgapur. Tap to enlarge.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-full="./assets/studio-kshitij-1.jpg"
+              data-caption="Studio KSHITIJ — Audio &amp; Music Production Recording Studio, IQ City MC2, Durgapur"
+            >
+              <img
+                src="./assets/studio-kshitij-1.jpg"
+                alt="Studio KSHITIJ — Audio and Music Production Recording Studio, IQ City MC2, Durgapur"
+                loading="lazy"
+                width="1200"
+                height="900"
+              />
+            </button>
+            <figcaption class="gallery-caption">
+              <span>Studio KSHITIJ · 5th Floor, Myrtle Croft 2</span>
+              <a
+                href="https://maps.app.goo.gl/mKDYwaJKo2p4cKtD8?g_st=ac"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View More Photos on Google Maps
+              </a>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
       <section id="services" class="section">
         <div class="section-head">
           <h2>Studio Services</h2>
@@ -139,29 +174,57 @@
       </section>
 
       <section id="location" class="section location-card">
-        <div class="location-info">
-          <h2>Visit Studio KSHITIJ</h2>
-          <p class="address">
-            <strong>5th Floor, Flat No. 5C, Myrtle Croft 2</strong><br />
-            IQ City MC2 Building, Mohunbagan Avenue, Bijra / B-Zone<br />
-            Durgapur, West Bengal 713205, India
-          </p>
-          <ul class="meta-list">
-            <li><strong>Hours:</strong> Open Daily (Mon – Sun), 2:00 PM – 12:00 AM IST</li>
-            <li><strong>Phone:</strong> <a href="tel:+919332008432">+91 93320 08432</a></li>
-          </ul>
-          <div class="hero-actions">
-            <a
-              class="btn btn-primary"
-              href="https://maps.app.goo.gl/mKDYwaJKo2p4cKtD8?g_st=ac"
-              target="_blank"
-              rel="noopener noreferrer"
+        <div class="location-grid">
+          <div class="location-info">
+            <h2>Visit Studio KSHITIJ</h2>
+            <p class="address">
+              <strong>5th Floor, Flat No. 5C, Myrtle Croft 2</strong><br />
+              IQ City MC2 Building, Mohunbagan Avenue, Bijra / B-Zone<br />
+              Durgapur, West Bengal 713205, India
+            </p>
+            <ul class="meta-list">
+              <li><strong>Hours:</strong> Open Daily (Mon – Sun), 2:00 PM – 12:00 AM IST</li>
+              <li><strong>Phone:</strong> <a href="tel:+919332008432">+91 93320 08432</a></li>
+            </ul>
+            <div class="hero-actions">
+              <a
+                class="btn btn-primary"
+                href="https://maps.app.goo.gl/mKDYwaJKo2p4cKtD8?g_st=ac"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Directions on Google Maps
+              </a>
+            </div>
+          </div>
+          <div class="location-preview">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-full="./assets/studio-kshitij-1.jpg"
+              data-caption="Studio KSHITIJ — Myrtle Croft 2, IQ City MC2, Durgapur"
             >
-              Directions on Google Maps
-            </a>
+              <img
+                src="./assets/studio-kshitij-1.jpg"
+                alt="Studio KSHITIJ exterior and studio space preview"
+                loading="lazy"
+                width="1200"
+                height="900"
+              />
+            </button>
           </div>
         </div>
       </section>
+
+      <dialog id="photo-lightbox" class="lightbox" aria-label="Studio photo preview">
+        <div class="lightbox-inner">
+          <button id="lightbox-close" type="button" class="btn btn-sm lightbox-close" aria-label="Close photo">
+            Close
+          </button>
+          <img id="lightbox-img" src="" alt="Studio KSHITIJ full preview" />
+          <p id="lightbox-caption" class="lightbox-caption"></p>
+        </div>
+      </dialog>
     </main>
 
     <footer class="site-footer">
