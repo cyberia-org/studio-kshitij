@@ -1,0 +1,17 @@
+{
+  "name": "studio-wasm",
+  "type": "module",
+  "description": "WebAssembly bindings for Studio KSHITIJ landing page",
+  "version": "0.1.0",
+  "license": "MIT",
+  "files": [
+    "studio_wasm_bg.wasm",
+    "studio_wasm.js",
+    "studio_wasm.d.ts"
+  ],
+  "main": "studio_wasm.js",
+  "types": "studio_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
